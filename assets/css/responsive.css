@@ -1,0 +1,138 @@
+@media screen and (max-width: 1199px) {}
+
+@media screen and (max-width: 991px) {
+    #header {
+        position: fixed;
+        top: 0;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    #header .container {
+        justify-content: space-between;
+    }
+
+    .main_menu {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .is-closed {
+        display: block;
+    }
+
+    .logo-site img {
+        max-width: 140px;
+    }
+
+    .mmenu .main_menu {
+        display: block;
+    }
+
+    .main_menu > li {
+        margin-bottom: 20px;
+    }
+
+    .main_menu > li > a {
+        color: rgb(0 0 0 / 60%);
+    }
+    
+    .dropdown-menu.show {
+        position: relative !important;
+        transform: unset !important;
+        border: 0;
+    }
+    
+    .section_home .item {
+        min-height: calc(50vh - 79px);
+    }
+    .home_txt h1 {
+        font-size: 32px;
+    }
+    
+    .bg-hero {
+        background-size: cover !important;
+        background-position: unset;
+    }
+    
+    .thumb-about:before {
+        width: 100%;
+    }
+    .thumb-about img {
+        width: 100%;
+        background-size: 100%;
+        top: 20px;
+    }
+    .item-educational {
+        margin-bottom: 40px;
+    }
+    .item-news {
+        flex-direction: column;
+    }
+    .item-news figure {
+        width: 100%;
+    }
+    .txt-news {
+        width: 100%;
+    }
+    .txt-news p {
+        margin-bottom: 30px;
+    }
+    aside {
+        margin-top: 40px;
+    }
+    .item-team {
+        margin-bottom: 24px;
+    }
+    .section_available_programs .sec_head {
+        width: 100%;
+    }
+    #programs-carousel {
+        width: 100%;
+    }
+    .txt-excellence h2 {
+        font-size: 32px;
+    }
+    .form-contact {
+        margin-top: 30px;
+    }
+    .cont-ft {
+        margin-bottom: 20px;
+    }
+    /* .section_testimonials .container {
+        flex-direction: column;
+    }
+    .section_testimonials .sec_head {
+        width: 100%;
+    }
+    .section_testimonials {
+        padding: 80px 0 0;
+    }
+    .wrapper-testimonials {
+        width: 100%;
+        padding: 0px 0;
+    }
+    .wrapper-testimonials:before {
+        width: 150px;
+        height: 150px;
+        left: 0;
+        top: -120px;
+    }
+    #testimonials-carousel {
+        width: 100%;
+    }
+    .section_testimonials:before {
+        display: none;
+    } */
+    
+    .section_testimonials .sec_head {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 767px) {}
+
+@media screen and (max-width: 500px) {}
