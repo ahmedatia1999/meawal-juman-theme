@@ -23,7 +23,6 @@
 **[معول](https://www.meawal.com)** — تصميم مواقع للمؤسسات التعليمية والجمعيات في الرياض والسعودية.
 
 - [www.meawal.com](https://www.meawal.com)
-- hello@meawal.com
 
 ---
 
